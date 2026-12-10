@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "MobileCraft",
+    "slug": "mobilecraft",
+    "version": "0.1.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#14171c"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.hardcraft.app",
+      "appleTeamId": "P8WYFGZ5B5",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSLocalNetworkUsageDescription": "MobileCraft finds your Hardcraft adapters on the local network and talks to them there.",
+        "NSBonjourServices": [
+          "_hardcraft._tcp",
+          "_scpi-raw._tcp"
+        ]
+      }
+    },
+    "android": {
+      "package": "ai.hardcraft.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#14171c"
+      },
+      "permissions": [
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.ACCESS_WIFI_STATE"
+      ],
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-localization",
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": [],
+          "neverForLocation": true,
+          "bluetoothAlwaysPermission": "MobileCraft uses Bluetooth to find your Hardcraft adapters, set up their Wi-Fi and talk to them."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "16.4"
+          }
+        }
+      ]
+    ]
+  }
+}
