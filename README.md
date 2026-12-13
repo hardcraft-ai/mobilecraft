@@ -48,7 +48,7 @@ Release builds are made with EAS Build (`eas.json`).
 ## Privacy
 
 MobileCraft collects no data: no account, no analytics, no third-party services. It talks only to the adapters you
-connect to. [docs/privacy.md](docs/privacy.md).
+connect to. Privacy statement and support: [hardcraft.ai/app](https://hardcraft.ai/app/) (also [docs/privacy.md](docs/privacy.md)).
 
 ## Licence
 
