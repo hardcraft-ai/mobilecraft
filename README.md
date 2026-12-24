@@ -52,4 +52,4 @@ connect to. Privacy statement and support: [hardcraft.ai/app](https://hardcraft.
 
 ## Licence
 
-Apache License 2.0, [LICENSE](LICENSE). Part of [hardcraft.ai](https://hardcraft.ai).
+Apache License 2.0, [LICENSE](LICENSE). [MobileCraft](https://hardcraft.ai/mobilecraft/) is part of [Hardcraft](https://hardcraft.ai).
